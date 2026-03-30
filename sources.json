@@ -1,0 +1,110 @@
+{
+  "feeds": {
+    "de_it_news": [
+      {
+        "name": "Heise Online",
+        "url": "https://www.heise.de/rss/heise-atom.xml",
+        "language": "de",
+        "category": "general_it"
+      },
+      {
+        "name": "Golem.de",
+        "url": "https://rss.golem.de/rss.php?feed=ATOM1.0",
+        "language": "de",
+        "category": "general_it"
+      },
+      {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/rss/news.xml",
+        "language": "de",
+        "category": "general_it"
+      },
+      {
+        "name": "CloudComputing-Insider",
+        "url": "https://www.cloudcomputing-insider.de/rss",
+        "language": "de",
+        "category": "cloud"
+      },
+      {
+        "name": "Security-Insider",
+        "url": "https://www.security-insider.de/rss",
+        "language": "de",
+        "category": "security"
+      },
+      {
+        "name": "IT-Business",
+        "url": "https://www.it-business.de/rss",
+        "language": "de",
+        "category": "it_business"
+      }
+    ],
+    "international_it": [
+      {
+        "name": "The Register",
+        "url": "https://www.theregister.com/headlines.atom",
+        "language": "en",
+        "category": "general_it"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+        "language": "en",
+        "category": "general_it"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://feeds.feedburner.com/TechCrunch",
+        "language": "en",
+        "category": "general_it"
+      },
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/rss/index.xml",
+        "language": "en",
+        "category": "general_it"
+      },
+      {
+        "name": "ZDNet",
+        "url": "https://www.zdnet.com/news/rss.xml",
+        "language": "en",
+        "category": "general_it"
+      }
+    ],
+    "vendor_blogs": [
+      {
+        "name": "Microsoft Blog",
+        "url": "https://blogs.microsoft.com/feed/",
+        "language": "en",
+        "category": "vendor"
+      },
+      {
+        "name": "AWS Blog",
+        "url": "https://aws.amazon.com/blogs/aws/feed/",
+        "language": "en",
+        "category": "vendor"
+      },
+      {
+        "name": "Google Cloud Blog",
+        "url": "https://cloud.google.com/feeds/gcp-blog.xml",
+        "language": "en",
+        "category": "vendor"
+      }
+    ]
+  },
+  "default_topics": [
+    "ai", "kuenstliche intelligenz", "artificial intelligence", "machine learning",
+    "cloud", "azure", "aws", "gcp", "multi-cloud",
+    "security", "it-sicherheit", "cybersecurity", "zero trust", "bsi", "kritis",
+    "managed services", "outsourcing", "it-dienstleister",
+    "servicenow", "itsm", "itil",
+    "digitale souveraenitaet", "digital sovereignty", "gaia-x",
+    "copilot", "microsoft 365", "microsoft",
+    "transformation", "digitalisierung", "modernisierung",
+    "systemhaus", "bechtle", "it-handel",
+    "public sector", "oeffentliche verwaltung", "behoerden",
+    "sap", "erp",
+    "nist", "iso 27001", "compliance",
+    "green it", "nachhaltigkeit",
+    "ki-regulierung", "eu ai act"
+  ]
+}
